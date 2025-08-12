@@ -1,0 +1,289 @@
+.main {
+    margin: 0px;
+    padding: 0px;
+}
+
+.first-class {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: underline;
+    background-image: linear-gradient(to right, red, green, 60%, yellow);
+}
+
+.second-class {
+    display: flex;
+    border: 5px solid red;
+    background-color: aquamarine;
+    justify-content: center;
+    border-radius: 20px;
+    font-weight: bold;
+    width: 900px;
+    margin-left: 200px;
+}
+
+.fourth-class {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: underline;
+    background-image: linear-gradient(to right, red, yellow, red);
+}
+
+.third-class {
+    border: 5px solid black;
+    background-color: aquamarine;
+    border-radius: 10ppx;
+    margin-top: 30px;
+    padding-top: 15px;
+}
+
+.box {
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+   
+}
+
+.box1 {
+    border: 2px solid green;
+    border-radius: 15px;
+    background-color: #00FFFF;
+    font-weight: bold;
+    height: 100px;
+    width: 350px;
+    padding: 21px;
+    margin-top: -15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    text-align: center;
+}
+
+.box2 {
+    border: 2px solid green;
+    border-radius: 15px;
+    background-color: #00FFFF;
+    font-weight: bold;
+    height: 100px;
+    width: 350px;
+    padding: 21px;
+    margin-top: -15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    text-align: center;
+}
+
+.box3 {
+    border: 2px solid green;
+    border-radius: 15px;
+    background-color: #00FFFF;
+    font-weight: bold;
+    height: 100px;
+    width: 350px;
+    padding: 21px;
+    margin-top: -15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    text-align: center;
+}
+
+.second-row {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.box4 {
+    border: 2px solid green;
+    border-radius: 15px;
+    background-color: #00FFFF;
+    font-weight: bold;
+    height: 100px;
+    width: 350px;
+    padding: 21px;
+    margin-top: -15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    text-align: center;
+}
+
+.fifth-class {
+    display: flex;
+    justify-content: space-evenly;
+    background: radial-gradient(blue, aqua, green);
+    height: 200px;
+    align-items: center;
+    
+}
+
+.name {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+    
+}
+.name1{
+    height: 150px;
+    width: 250px;
+    border: 5px solid red;
+    border-radius: 10px;
+    background-color: yellow;
+    text-align: center;
+    text-decoration: underline;
+    margin-right: 30px;
+    color: brown;
+    
+}
+.name2{
+    height: 150px;
+    width: 250px;
+    border: 5px solid red;
+    border-radius: 10px;
+    background-color: yellow;
+    text-align: center;
+    color: green;
+    text-decoration: underline;
+    margin-right: 30px;
+    background-image: radial-gradient(circle at top right,  red ,blue,black);
+    
+}.name3{
+    height: 150px;
+    width: 250px;
+    border: 5px solid red;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    text-decoration: underline;
+    margin-right: 30px;
+    background-image: radial-gradient(circle at top ,  black ,blue,black);
+}
+.name4{
+    height: 150px;
+    width: 250px;
+    border: 5px solid red;
+    border-radius: 10px;
+    background-color: yellow;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.six-class{
+    display: block;
+    border: 5px solid red;
+   height: 500px;
+   margin-top: 30px;
+}
+.career{
+    background-color: red;
+    height: 20px;
+    margin-top: 20px;
+    width: 1240px;
+    text-align: center;
+    padding-top: 10px;
+    color: white;
+}
+
+.ABC{
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-between; */
+    
+}
+.largest{
+    display: flex;
+    flex-direction: column;
+}
+.Study{
+    height: 200px;
+    width: 200px;
+    margin-top: 20px;
+    margin-left: 20px;
+    color: white;
+    text-align: center;
+    font-size: larger;
+    text-decoration: underline;
+    background-color: rgb(17, 16, 16);
+}
+
+.small{
+    display: flex;
+    flex-direction: row;
+}
+.first{
+   margin-left: 20px;
+    background-color: #09e497;
+    font-weight: bold;
+    height: 70px;
+    width: 300px;
+    margin-top: 20px;
+    text-align: center; 
+}
+.second{  
+    margin-left: 20px;
+    background-color: #09e497;
+    font-weight: bold;
+    height: 70px;
+    width: 300px;
+    margin-top: 20px;
+    text-align: center; 
+}
+.third{
+    margin-left: 20px;
+    background-color: #09e497;
+    font-weight: bold;
+    height: 70px;
+    width: 300px;
+    margin-top: 20px;
+    text-align: center; 
+}
+.large{
+    display: flex;
+    flex-direction: column;
+}
+.Large{
+    height: 70px;
+    margin-top: 30px;
+    margin-left: 20px;
+    width: 945px;
+    background-color: red;
+}
+.BEST{
+    background-color: red;
+    height: 20px;
+    margin-top: 70px;
+    width: 1240px;
+    text-align: center;
+    padding-top: 10px;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
